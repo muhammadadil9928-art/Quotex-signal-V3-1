@@ -1,0 +1,1 @@
+Quotex Signal Generator v3.1 - asset/timeframe picker + parameter controls. Build on Codemagic.

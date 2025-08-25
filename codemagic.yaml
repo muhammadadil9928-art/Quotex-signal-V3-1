@@ -1,0 +1,14 @@
+workflows:
+  android-workflow:
+    name: Build Android APK
+    environment:
+      flutter: stable
+    scripts:
+      - flutter pub get
+      - flutter build apk --release
+    artifacts:
+      - build/app/outputs/flutter-apk/app-release.apk
+    publishing:
+      email:
+        recipients:
+          - muhammadadil9928@gmail.com
